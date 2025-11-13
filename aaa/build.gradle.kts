@@ -1,0 +1,12 @@
+plugins {
+    java
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation("com.google.guava:guava:32.1.1-jre")
+    testImplementation("junit:junit:4.13.2")
+}
